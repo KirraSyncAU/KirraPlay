@@ -12,7 +12,11 @@ Play your music in the app: queues, playlists, shuffle/repeat, resume where you 
 
 KirraPlay is the client half of the suite: it talks to a KirraMedia server (see the KirraMedia repo), or install all three apps together from KirraPlaySuite.
 
-Version **0.1.0** (Phase 1). Sibling repos: [KirraPlay](https://github.com/KirraSyncAU/KirraPlay) · [KirraMedia](https://github.com/KirraSyncAU/KirraMedia) · [KirraCast](https://github.com/KirraSyncAU/KirraCast) · [KirraPlaySuite](https://github.com/KirraSyncAU/KirraPlaySuite)
+Version **0.7.7** (build 0.7.7+20261230). Sibling repos: [KirraPlay](https://github.com/KirraSyncAU/KirraPlay) · [KirraMedia](https://github.com/KirraSyncAU/KirraMedia) · [KirraCast](https://github.com/KirraSyncAU/KirraCast) · [KirraPlaySuite](https://github.com/KirraSyncAU/KirraPlaySuite)
+
+## Help → About
+
+In the app, **Help → ⭐ About KirraPlay** (no separate About tab) shows version/build, links to [this repo](https://github.com/KirraSyncAU/KirraPlay), the [KirraSyncAU organisation](https://github.com/KirraSyncAU), [releases/updates](https://github.com/KirraSyncAU/KirraPlay/releases), the [changelog](CHANGELOG.md) and [issue reporting](https://github.com/KirraSyncAU/KirraPlay/issues), plus **Copy system info** (no passwords, tokens or secrets). The small version in the header/footer opens it.
 
 ## Credit
 
